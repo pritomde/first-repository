@@ -1,2 +1,4 @@
 # first-repository
-My first git repository for learning
+My first repository for learning git & github
+<br>
+Date - 13/01/2026
